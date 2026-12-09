@@ -1,0 +1,11 @@
+sale_id,order_id,product_name,category,quantity,unit_price,total_amount,sale_date,customer_id,region
+1,ORD001,Laptop,Electronics,2,450000,900000,2026-01-05,CUST001,South West
+2,ORD002,Phone,Electronics,3,250000,750000,2026-01-06,CUST002,North Central
+3,ORD003,Chair,Furniture,4,35000,140000,2026-01-07,CUST003,South East
+4,ORD004,Table,Furniture,2,85000,170000,2026-01-08,CUST004,South West
+5,ORD005,Headphones,Electronics,5,18000,90000,2026-01-09,CUST005,North West
+6,ORD006,Blender,Home Appliances,2,45000,90000,2026-01-10,CUST006,South South
+7,ORD007,Printer,Electronics,1,120000,120000,2026-01-11,CUST007,North East
+8,ORD008,Sofa,Furniture,1,350000,350000,2026-01-12,CUST008,South West
+9,ORD009,Microwave,Home Appliances,2,95000,190000,2026-01-13,CUST009,North Central
+10,ORD010,Keyboard,Electronics,3,15000,45000,2026-01-14,CUST010,South East
