@@ -1,0 +1,15 @@
+.venv/
+.venv-dbt/
+.env
+__pycache__/
+*.pyc
+logs/
+data/
+
+
+.env
+.venv/
+.venv-dbt/
+__pycache__/
+*.pyc
+.vscode/

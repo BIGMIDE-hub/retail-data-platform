@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price
+201,Laptop,Technology,850000.00
+202,Monitor,Technology,90000.00
+203,Office Chair,Furniture,120000.00
+204,Printer,Technology,210000.00
+205,Keyboard,Accessories,25000.00
+206,Mouse,Accessories,15000.00
+207,Desk,Furniture,180000.00
+208,Headset,Accessories,45000.00
+209,Router,Technology,70000.00
+210,Projector,Technology,320000.00
+211,Notebook Pack,Office Supplies,8000.00
+212,Desk Lamp,Furniture,35000.00
+213,External Drive,Technology,65000.00
+214,Webcam,Technology,55000.00
+215,Standing Desk,Furniture,280000.00
+216,Power Bank,Accessories,40000.00
+217,Paper Ream,Office Supplies,7500.00
+218,Filing Cabinet,Furniture,160000.00
+219,USB Hub,Accessories,30000.00
+220,Office Phone,Technology,95000.00
